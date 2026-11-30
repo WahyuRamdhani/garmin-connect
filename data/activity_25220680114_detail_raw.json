@@ -20,8 +20,8 @@
     "sortOrder": 10
   },
   "accessControlRuleDTO": {
-    "typeId": 2,
-    "typeKey": "private"
+    "typeId": 3,
+    "typeKey": "subscribers"
   },
   "timeZoneUnitDTO": {
     "unitId": 134,
@@ -39,7 +39,7 @@
       "formatKey": "fit"
     },
     "associatedCourseId": null,
-    "lastUpdateDate": "2026-11-28T01:30:20.0",
+    "lastUpdateDate": "2026-11-28T07:49:57.0",
     "uploadedDate": "2026-11-28T01:30:20.0",
     "videoUrl": null,
     "hasPolyline": true,
@@ -87,12 +87,12 @@
     "hasMultiDayActivities": false,
     "personalRecord": true,
     "gcj02": false,
+    "manualActivity": false,
+    "trimmed": false,
     "runPowerWindDataEnabled": null,
     "elevationCorrected": true,
-    "manualActivity": false,
     "autoCalcCalories": false,
-    "favorite": false,
-    "trimmed": false
+    "favorite": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-28T05:24:46.0",

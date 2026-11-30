@@ -85,8 +85,8 @@
     "ROLE_GCW_USER"
   ],
   "privacy": {
-    "typeId": 2,
-    "typeKey": "private"
+    "typeId": 3,
+    "typeKey": "subscribers"
   },
   "userPro": false,
   "hasVideo": false,
@@ -238,13 +238,13 @@
   "endTimeGMT": "2026-11-13 09:46:54",
   "qualifyingDive": false,
   "activityUUID": "1cf6025c-5fb2-486b-a84d-3630a5b34c32",
-  "pr": false,
+  "elevationCorrected": true,
+  "atpActivity": true,
+  "decoDive": false,
+  "autoCalcCalories": false,
   "favorite": false,
+  "pr": false,
   "purposeful": false,
   "parent": false,
-  "decoDive": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
-  "elevationCorrected": true,
-  "atpActivity": true
+  "manualActivity": false
 }
