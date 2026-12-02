@@ -87,12 +87,12 @@
     "hasMultiDayActivities": false,
     "personalRecord": false,
     "gcj02": false,
-    "manualActivity": false,
-    "trimmed": false,
     "runPowerWindDataEnabled": null,
+    "manualActivity": false,
     "elevationCorrected": true,
     "autoCalcCalories": false,
-    "favorite": false
+    "favorite": false,
+    "trimmed": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-13T16:23:00.0",
