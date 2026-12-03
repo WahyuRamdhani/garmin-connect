@@ -11,6 +11,7 @@
     "typeKey": "running",
     "parentTypeId": 17,
     "isHidden": false,
+    "usesConnectedGps": true,
     "restricted": false,
     "trimmable": true
   },
@@ -90,9 +91,9 @@
     "runPowerWindDataEnabled": null,
     "autoCalcCalories": false,
     "favorite": false,
-    "elevationCorrected": true,
     "manualActivity": false,
-    "trimmed": false
+    "trimmed": false,
+    "elevationCorrected": true
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-11T05:42:12.0",

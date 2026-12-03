@@ -11,6 +11,7 @@
     "typeKey": "running",
     "parentTypeId": 17,
     "isHidden": false,
+    "usesConnectedGps": true,
     "restricted": false,
     "trimmable": true
   },
@@ -85,11 +86,11 @@
     "trainingPlanId": 1791152880,
     "sessionResultType": "ORIGINAL",
     "hasMultiDayActivities": false,
-    "trimmed": false,
-    "autoCalcCalories": false,
     "runPowerWindDataEnabled": null,
     "favorite": false,
     "manualActivity": false,
+    "trimmed": false,
+    "autoCalcCalories": false,
     "elevationCorrected": true,
     "personalRecord": false,
     "gcj02": false

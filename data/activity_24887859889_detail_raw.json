@@ -11,6 +11,7 @@
     "typeKey": "running",
     "parentTypeId": 17,
     "isHidden": false,
+    "usesConnectedGps": true,
     "restricted": false,
     "trimmable": true
   },
@@ -89,9 +90,9 @@
     "gcj02": false,
     "runPowerWindDataEnabled": null,
     "manualActivity": false,
+    "autoCalcCalories": false,
     "favorite": false,
     "elevationCorrected": true,
-    "autoCalcCalories": false,
     "trimmed": false
   },
   "summaryDTO": {

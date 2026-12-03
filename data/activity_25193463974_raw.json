@@ -8,6 +8,7 @@
     "typeKey": "running",
     "parentTypeId": 17,
     "isHidden": false,
+    "usesConnectedGps": true,
     "restricted": false,
     "trimmable": true
   },
@@ -164,13 +165,13 @@
   "endTimeGMT": "2026-11-25 10:09:38",
   "qualifyingDive": false,
   "activityUUID": "bc4e313f-7386-47d2-86b0-2cd68fe2a18a",
-  "purposeful": false,
-  "pr": false,
-  "favorite": false,
-  "parent": false,
-  "decoDive": false,
-  "manualActivity": false,
   "autoCalcCalories": false,
+  "favorite": false,
+  "decoDive": false,
   "elevationCorrected": true,
-  "atpActivity": false
+  "atpActivity": false,
+  "pr": false,
+  "purposeful": false,
+  "parent": false,
+  "manualActivity": false
 }

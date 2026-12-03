@@ -43,8 +43,8 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         },
         {
           "scheduledWorkoutId": 1837736265,
@@ -71,8 +71,8 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         },
         {
           "scheduledWorkoutId": 1852249464,
@@ -99,8 +99,8 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         },
         {
           "scheduledWorkoutId": 1854521369,
@@ -127,14 +127,14 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         },
         {
-          "scheduledWorkoutId": 1848132801,
+          "scheduledWorkoutId": 1857858518,
           "workoutUuid": null,
-          "workoutId": 1769169040,
-          "workoutName": "Long Easy Run",
+          "workoutId": 1778836959,
+          "workoutName": "Speed Repeats",
           "workoutType": "running",
           "scheduleDate": "2026-12-04",
           "atpPlanId": 1791152880,
@@ -155,14 +155,14 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         },
         {
-          "scheduledWorkoutId": 1857858518,
+          "scheduledWorkoutId": 1848132801,
           "workoutUuid": null,
-          "workoutId": 1778836959,
-          "workoutName": "Speed Repeats",
+          "workoutId": 1769169040,
+          "workoutName": "Long Easy Run",
           "workoutType": "running",
           "scheduleDate": "2026-12-06",
           "atpPlanId": 1791152880,
@@ -183,8 +183,8 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         },
         {
           "scheduledWorkoutId": 1859896855,
@@ -211,8 +211,8 @@
           "tpType": null,
           "workoutPhrase": null,
           "isRestDay": null,
-          "race": false,
-          "protected": false
+          "protected": false,
+          "race": false
         }
       ]
     }

@@ -11,6 +11,7 @@
     "typeKey": "running",
     "parentTypeId": 17,
     "isHidden": false,
+    "usesConnectedGps": true,
     "restricted": false,
     "trimmable": true
   },
@@ -85,14 +86,14 @@
     "trainingPlanId": 1791152880,
     "sessionResultType": "ORIGINAL",
     "hasMultiDayActivities": false,
-    "personalRecord": false,
-    "gcj02": false,
-    "runPowerWindDataEnabled": null,
     "manualActivity": false,
+    "runPowerWindDataEnabled": null,
     "elevationCorrected": true,
+    "trimmed": false,
     "autoCalcCalories": false,
     "favorite": false,
-    "trimmed": false
+    "personalRecord": false,
+    "gcj02": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-08T07:59:03.0",
