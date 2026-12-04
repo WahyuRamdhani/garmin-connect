@@ -9,8 +9,8 @@
     "parentTypeId": 17,
     "isHidden": false,
     "usesConnectedGps": true,
-    "trimmable": true,
-    "restricted": false
+    "restricted": false,
+    "trimmable": true
   },
   "eventType": {
     "typeId": 9,
@@ -241,13 +241,13 @@
   "endTimeGMT": "2026-11-16 22:41:38",
   "qualifyingDive": false,
   "activityUUID": "2e6dce9a-266c-4487-9a99-abb15185db3e",
-  "pr": false,
-  "favorite": false,
-  "purposeful": false,
-  "manualActivity": false,
-  "parent": false,
-  "decoDive": false,
   "autoCalcCalories": false,
   "elevationCorrected": true,
-  "atpActivity": true
+  "atpActivity": true,
+  "decoDive": false,
+  "parent": false,
+  "purposeful": false,
+  "manualActivity": false,
+  "pr": false,
+  "favorite": false
 }
