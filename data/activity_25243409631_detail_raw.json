@@ -91,9 +91,9 @@
     "runPowerWindDataEnabled": null,
     "autoCalcCalories": false,
     "favorite": false,
-    "trimmed": false,
     "manualActivity": false,
-    "elevationCorrected": true
+    "elevationCorrected": true,
+    "trimmed": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-30T16:10:50.0",
