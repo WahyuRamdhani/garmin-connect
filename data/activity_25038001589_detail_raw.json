@@ -89,11 +89,11 @@
     "personalRecord": false,
     "gcj02": false,
     "runPowerWindDataEnabled": null,
-    "elevationCorrected": true,
-    "trimmed": false,
     "manualActivity": false,
+    "autoCalcCalories": false,
     "favorite": false,
-    "autoCalcCalories": false
+    "elevationCorrected": true,
+    "trimmed": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-11T05:42:12.0",

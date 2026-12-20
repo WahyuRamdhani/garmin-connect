@@ -1,8 +1,9 @@
 date,plan_name,workout_name,sport,workout_type,estimated_duration_min,estimated_distance_km,completed,activity_id,workout_id,workout_uuid,is_rest_day,is_race_day
-2026-12-09,,Hill Repeats,running,,,,False,,1782204535,,False,False
 2026-12-13,,Goal Pace Repeats,running,,,,False,,1780866563,,False,False
 2026-12-16,,Hill Repeats,running,,,,False,,1792422026,,False,False
 2026-12-17,,Long Easy Run,running,,,,True,25419816510,1783802294,,False,False
 2026-12-19,,Goal Pace Repeats,running,,,,False,,1788577533,,False,False
-2026-12-20,,Long Easy Run,running,,,,False,,1795715229,,False,False
+2026-12-20,,Long Easy Run,running,,,,True,25448730487,1795715229,,False,False
 2026-12-23,,Goal Pace Repeats,running,,,,False,,1795807538,,False,False
+2026-12-25,,Magic Mile,running,,,,False,,1797992176,,False,False
+2026-12-27,,Speed Repeats,running,,,,False,,1798112720,,False,False

@@ -85,8 +85,8 @@
     "personalRecord": false,
     "gcj02": false,
     "runPowerWindDataEnabled": null,
-    "elevationCorrected": true,
     "trimmed": false,
+    "elevationCorrected": true,
     "autoCalcCalories": false,
     "favorite": false,
     "manualActivity": false

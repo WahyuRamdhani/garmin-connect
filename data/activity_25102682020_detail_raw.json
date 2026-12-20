@@ -90,10 +90,10 @@
     "gcj02": false,
     "runPowerWindDataEnabled": null,
     "elevationCorrected": true,
-    "autoCalcCalories": false,
-    "favorite": false,
     "trimmed": false,
-    "manualActivity": false
+    "manualActivity": false,
+    "favorite": false,
+    "autoCalcCalories": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-11-17T05:33:08.0",
