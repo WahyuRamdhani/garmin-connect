@@ -227,13 +227,13 @@
   "endTimeGMT": "2026-12-17 00:52:56",
   "qualifyingDive": false,
   "activityUUID": "c9dfd4aa-cfb9-4c6a-8197-5fa3ed38daf0",
-  "parent": false,
-  "decoDive": false,
-  "favorite": false,
   "purposeful": false,
-  "pr": false,
   "manualActivity": false,
   "autoCalcCalories": false,
   "elevationCorrected": true,
-  "atpActivity": true
+  "atpActivity": true,
+  "favorite": false,
+  "decoDive": false,
+  "pr": false,
+  "parent": false
 }

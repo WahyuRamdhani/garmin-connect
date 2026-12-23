@@ -18,7 +18,7 @@
     "sortOrder": 10
   },
   "isFavorite": false,
-  "isPR": true,
+  "isPR": false,
   "isAutoCalcCalories": false,
   "isParent": false,
   "distance": 3274.8701171875,
@@ -240,13 +240,13 @@
   "endTimeGMT": "2026-12-02 09:19:27",
   "qualifyingDive": false,
   "activityUUID": "0f66bde8-2d0a-4d90-984a-e8e3cb95d8d8",
-  "parent": false,
-  "decoDive": false,
-  "favorite": false,
   "purposeful": false,
-  "pr": true,
   "manualActivity": false,
   "autoCalcCalories": false,
   "elevationCorrected": true,
-  "atpActivity": true
+  "atpActivity": true,
+  "favorite": false,
+  "decoDive": false,
+  "pr": false,
+  "parent": false
 }

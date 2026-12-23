@@ -86,14 +86,14 @@
     "trainingPlanId": 1791152880,
     "sessionResultType": "ORIGINAL",
     "hasMultiDayActivities": false,
-    "personalRecord": false,
-    "gcj02": false,
-    "runPowerWindDataEnabled": null,
-    "elevationCorrected": true,
+    "manualActivity": false,
+    "trimmed": false,
     "autoCalcCalories": false,
     "favorite": false,
-    "manualActivity": false,
-    "trimmed": false
+    "elevationCorrected": true,
+    "runPowerWindDataEnabled": null,
+    "personalRecord": false,
+    "gcj02": false
   },
   "summaryDTO": {
     "startTimeLocal": "2026-12-17T05:42:52.0",

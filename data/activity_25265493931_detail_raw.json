@@ -40,7 +40,7 @@
       "formatKey": "fit"
     },
     "associatedCourseId": null,
-    "lastUpdateDate": "2026-12-02T09:20:04.0",
+    "lastUpdateDate": "2026-12-22T23:55:42.0",
     "uploadedDate": "2026-12-02T09:20:04.0",
     "videoUrl": null,
     "hasPolyline": true,
@@ -86,13 +86,13 @@
     "trainingPlanId": 1791152880,
     "sessionResultType": "ORIGINAL",
     "hasMultiDayActivities": false,
-    "personalRecord": true,
+    "personalRecord": false,
     "gcj02": false,
     "runPowerWindDataEnabled": null,
-    "elevationCorrected": true,
     "manualActivity": false,
     "autoCalcCalories": false,
     "favorite": false,
+    "elevationCorrected": true,
     "trimmed": false
   },
   "summaryDTO": {
