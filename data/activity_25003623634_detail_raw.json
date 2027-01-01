@@ -90,8 +90,8 @@
     "gcj02": false,
     "runPowerWindDataEnabled": null,
     "elevationCorrected": true,
-    "trimmed": false,
     "autoCalcCalories": false,
+    "trimmed": false,
     "favorite": false,
     "manualActivity": false
   },
